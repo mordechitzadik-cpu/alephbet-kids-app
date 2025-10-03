@@ -1,0 +1,10 @@
+{
+  "name": "Aleph-Bet Kids",
+  "short_name": "AlephBet",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0ea5e9",
+  "dir": "rtl",
+  "lang": "he"
+}

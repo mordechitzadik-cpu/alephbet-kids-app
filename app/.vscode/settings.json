@@ -1,0 +1,11 @@
+{
+  "files.associations": {
+    "app/globals.css": "tailwindcss",
+    "*.css": "tailwindcss"
+  },
+  "css.validate": false,
+  "tailwindCSS.emmetCompletions": true,
+  "editor.quickSuggestions": {
+    "strings": true
+  }
+}
